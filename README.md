@@ -1,7 +1,8 @@
-# SPCL
+## SPCL: Structure-Preserving Multi-Physical-View Augmentation for Unsupervised Acoustic Representation Learning
 
-A compact PyTorch implementation of structure-preserving multi-physical-view
-augmentation for unsupervised acoustic representation learning.
+This repository contains the implementation of our paper:
+
+**SPCL: Structure-Preserving Multi-Physical-View Augmentation for Unsupervised Acoustic Representation Learning**, accepted to **AAAI 2027**.
 
 ## What is included
 
