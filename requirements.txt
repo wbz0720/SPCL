@@ -1,0 +1,7 @@
+torch>=2.2
+numpy
+pandas
+scipy
+h5py
+tqdm
+tensorboard
